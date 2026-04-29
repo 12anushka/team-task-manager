@@ -28,7 +28,9 @@ def create_app():
     return app
 
 app = create_app()
-
+@app.route("/")
+def home():
+    return "<h2>Team Task Manager API is Running 🚀</h2>"
 # ✅ For Railway / production
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
